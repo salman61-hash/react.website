@@ -1,0 +1,157 @@
+  
+  body h1{
+    color: #FFF;
+  }
+  
+  body h2{
+    color: #FFF;
+  }
+  body h3{
+    color: #FFF;
+  }
+  body h4{
+    color: #FFF;
+  }
+  body h5{
+    color: #FFF;
+  }
+  body h6{
+    color: #FFF;
+  }
+  body P{
+    color: #FFF;
+  }
+  body span{
+    color: #FFF;
+  }
+  body cite{
+    color: #FFF;
+  }
+  body a{
+    color: #FFF;
+  }
+
+  
+ 
+  .tp-hero-area {
+      margin: 150px 0 120px 0;
+      position: relative;
+      overflow: hidden;
+  }
+
+  .tp-hero-img-1 {
+      margin-bottom: 67px;
+      position: relative;
+  }
+
+  .tp-hero-img-2 img {
+      max-width: 100%;
+  }
+
+  .tp-hero-title {
+      font-weight: 700;
+      font-size: 30px;
+      color: #fff;
+      margin-bottom: 22px;
+  }
+
+  .tp-hero-text {
+      font-weight: 400;
+      font-size: 20px;
+      color: #fff;
+      margin-bottom: 0;
+  }
+
+  .tp-hero-shape {
+      position: absolute;
+      top: -50px;
+      left: 0;
+      z-index: -1;
+  }
+
+  .tp-hero-shape-2 {
+      position: absolute;
+      top: -180px;
+      right: -80px;
+      z-index: -1;
+  }
+
+  .tp-about-gap {
+      margin: 0 10px;
+  }
+
+  .tp-about-gap img {
+      margin-bottom: 10px;
+  }
+
+  img {
+      max-width: 100%;
+  }
+
+  .tp-about-title {
+      font-weight: 700;
+      font-size: 44px;
+      color: #fff;
+      margin-bottom: 50px;
+  }
+
+  .navbar {
+      width: 100%;
+      height: 80px;
+      /* border: 1px solid white; */
+      margin-bottom: -1px;
+      justify-content: space-between;
+
+  }
+
+  .bg{
+      width: 100%;
+      /* border: 1px solid white; */
+      backdrop-filter: blur(500px);
+      background: #1d1d1f;
+      opacity: 0.9;
+      padding: 7px 0;
+  }
+
+  .header-logo img {
+      width: 131px;
+      height: 58px;
+  }
+
+  .header-center h5{
+      margin-right: 25px;
+      color: #fff;
+  }
+
+  .header-end {
+      gap: 35px;
+  }
+
+  .lower-div-text span {
+      margin-right: 60px;
+  }
+
+  .btn {
+      padding-left: 5px;
+  }
+
+  .left-div h4 {
+      font-weight: 400;
+      font-size: 21px;
+      color: #fff;
+  }
+
+  .lower-div-text span {
+      font-weight: 400;
+      font-size: 14px;
+      color: #f5f5f7;
+  }
+button.btn {
+    background: #1486f9;
+    border-radius: 17px;
+    padding: 2px 37px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #fff;
+}
+
